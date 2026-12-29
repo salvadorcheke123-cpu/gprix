@@ -120,6 +120,11 @@
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
   </style>
+<style id="margenes">
+    /* Márgenes tipo Snowball: 1200 px de contenido; solo la portada va de orilla a orilla. */
+    @media(min-width:1001px){:root{--orilla:clamp(40px,8.34vw,120px)}.ancho{padding-inline:max(var(--orilla),calc((100vw - 1200px)/2))}h1{font-size:clamp(50px,5.8vw,92px)}.inicio h1{max-width:5.6em}.inicio .texto{max-width:27ch}.foto{width:min(66vw,calc(100svh*1.5),calc(100vw - max(var(--orilla),calc((100vw - 1200px)/2)) - clamp(320px,25.7vw,370px)))}h2{font-size:clamp(38px,4.2vw,60px)}.pista,.cofre{width:min(1200px,calc(100% - 2*var(--orilla)));margin-inline:auto}.pista{height:clamp(420px,min(84svh,45.2vw),650px)}.plano{top:76%;transform:translate(-50%,-76%);width:max(100%,calc(clamp(420px,min(84svh,45.2vw),650px)*1.34))}.cofre{height:clamp(380px,min(68svh,36vw),520px)}.lado.sin{left:28px}.lado.con{right:28px}.funda{margin-left:0}.autos,.agua,.ppf,.servicios{padding-top:112px}.cotizar{margin-top:112px;padding-block:96px}.taller{padding-top:104px}}
+    @media(min-width:1001px) and (max-width:1120px){.cabeza nav{gap:18px}}
+  </style>
 </head>
 <body>
 <a class="salto" href="#contenido">Saltar al contenido</a>
