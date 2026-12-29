@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/index.html
+!/agua.js
+!/img/
+/img/*
+!/img/*.webp
+!/img/*.svg
+!/img/compartir.jpg

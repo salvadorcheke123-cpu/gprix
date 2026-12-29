@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>G Prix Car Detailing — Reflejo perfecto</title>
+  <meta name="description" content="PPF, recubrimiento cerámico y corrección de pintura en San Luis Potosí.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#e8e9eb">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="G Prix Car Detailing — Reflejo perfecto">
+  <meta property="og:description" content="PPF, cerámico y corrección de pintura en San Luis Potosí.">
+  <meta property="og:url" content="https://gprix.ligomia.com/">
+  <meta property="og:image" content="https://gprix.ligomia.com/img/compartir.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,50..125,100..900;1,50..125,100..900&display=swap" rel="stylesheet">
+  <script>
+    // The start sequence plays once per visit; without script or with reduced motion the page is simply on.
+    try { if (!matchMedia('(prefers-reduced-motion:reduce)').matches && !sessionStorage.gprix && scrollY < 40 && !location.hash) document.documentElement.classList.add('arranque'); } catch {}
+  </script>
+  <style>
+    :root{--piso:#e8e9eb;--blanco:#fff;--negro:#111215;--rojo:#e8323a;--rojo-boton:#d0202a;--gris:#5f656d;--orilla:clamp(20px,5vw,88px);--curva:cubic-bezier(.22,.8,.24,1)}
+    *,*:before,*:after{box-sizing:border-box}
+    html{background:var(--piso);scroll-behavior:smooth;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+    body{margin:0;color:var(--negro);font:400 17px/1.55 Saira,'Arial Narrow',Arial,sans-serif;overflow-x:clip}
+    h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}img,canvas{display:block}a{color:inherit;text-decoration:none}
+    button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}button,a{touch-action:manipulation;-webkit-user-select:none;user-select:none}
+    :focus{outline:none}:focus-visible{outline:3px solid var(--negro);outline-offset:4px}
+    h1,h2{font-style:italic;font-weight:800;font-stretch:118%;letter-spacing:-.03em;line-height:.96;text-wrap:balance}
+    h1{font-size:clamp(50px,7.4vw,124px)}h2{font-size:clamp(38px,5.4vw,84px)}
+    .ancho{padding-inline:max(var(--orilla),calc((100vw - 1500px)/2))}
+    .texto{max-width:44ch;color:var(--gris);font-size:clamp(17px,1.3vw,20px)}
+    .nota{font-size:13px;color:var(--gris);line-height:1.45}
+    .boton{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 30px;background:var(--rojo-boton);color:#fff;font-weight:650;font-size:17px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:background .18s,transform .14s}
+    .boton:active{transform:scale(.97)}.boton.negro{background:var(--negro)}
+    .liga{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-decoration-color:var(--rojo);text-decoration-thickness:2px;text-underline-offset:6px}
+    .fila{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+    .salto{position:absolute;left:12px;top:-80px;z-index:99;background:var(--negro);color:#fff;padding:12px 18px}.salto:focus{top:12px}
+    .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+    .cabeza{position:absolute;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding-block:max(18px,env(safe-area-inset-top)) 18px}
+    .cabeza img{width:132px;height:auto}.cabeza nav{display:flex;align-items:center;gap:34px;font-weight:600;font-size:15px}.cabeza nav a{min-width:44px;justify-content:center;display:inline-flex;align-items:center;min-height:44px}
+
+    /* Inicio: copy on the polished floor, the real workshop behind a slanted cut like the logo. */
+    .inicio{position:relative;min-height:max(620px,100svh);display:flex;align-items:center;overflow:hidden;isolation:isolate}
+    .inicio .copia{position:relative;z-index:3;padding-top:70px}.inicio h1{max-width:min(44vw,760px)}.inicio .fila{max-width:40vw}
+    .inicio .texto{margin:26px 0 34px;max-width:30ch}
+    .foto{position:absolute;z-index:1;inset:0 0 0 auto;width:min(66vw,calc(100svh*1.5));clip-path:polygon(17% 0,100% 0,100% 100%,0 100%)}
+    .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+    .foto .apagado{opacity:0}.foto:after{content:"";position:absolute;inset:0 0 auto;height:150px;background:linear-gradient(#111215e6,#11121500)}.cabeza nav a{color:#fff}
+    .semaforo{position:absolute;z-index:5;left:0;right:0;top:44%;display:none;justify-content:center;gap:clamp(12px,2.4vw,34px)}
+    .semaforo i{width:clamp(46px,7vw,104px);aspect-ratio:1;border-radius:50%;background:#1d1012;box-shadow:inset 0 0 0 2px #34191c}
+    .arranque,.arranque body{background:#08080a}.arranque .inicio .copia,.arranque .cabeza{opacity:0}.arranque .foto .apagado{opacity:1}.arranque .foto .auto{opacity:0}.arranque .semaforo{display:flex}
+    .arranque .semaforo i.on{background:var(--rojo);box-shadow:0 0 70px 8px #e8323a99,inset 0 0 18px #ffb2ae}
+    .prende,.prende body{transition:background .5s .1s}.prende .foto .apagado{animation:parpadeo .62s linear both}.prende .foto .auto{animation:entra .9s .16s var(--curva) both}
+    .prende .inicio .copia,.prende .cabeza{animation:sube .7s .3s var(--curva) both}
+    @keyframes parpadeo{0%{opacity:1}14%{opacity:.1}24%{opacity:.95}42%{opacity:.05}52%{opacity:.6}100%{opacity:0}}
+    @keyframes entra{from{opacity:0;transform:scale(.965)}to{opacity:1;transform:none}}@keyframes sube{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+    /* La parrilla */
+    .autos{padding-top:clamp(72px,9vw,140px)}.autos .titulo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 48px;margin-bottom:38px}
+    .pista{position:relative;height:min(92svh,62vw);overflow:hidden;background:#33343a;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}.pista:active{cursor:grabbing}
+    .plano{position:absolute;left:50%;top:79%;aspect-ratio:4/3;width:max(100%,calc(min(92svh,62vw)*1.34));transform:translate(-50%,-79%)}
+    .plano>img,.coche,.coche img{position:absolute;inset:0;width:100%;height:100%}.plano img{object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+    .coche{will-change:transform;visibility:hidden}.coche.ve{visibility:visible}.coche>*{transform:scale(.88);transform-origin:50% 92%}
+    .brillo{position:absolute;inset:0;opacity:0;background:linear-gradient(100deg,transparent 42%,#fff8 48%,#fffd 50%,#fff8 52%,transparent 58%) no-repeat 50% 0/220% 100%;-webkit-mask:var(--m) 50% 50%/cover no-repeat;mask:var(--m) 50% 50%/cover no-repeat;mix-blend-mode:soft-light}
+    .ficha{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:22px 40px;padding-block:28px 0}
+    .ficha h3{font-size:clamp(28px,3vw,46px);font-style:italic;font-weight:750;font-stretch:112%;letter-spacing:-.02em;line-height:1.05}.ficha .texto{margin-top:6px}
+    .nombres{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 26px}.nombres button{min-height:44px;font-weight:550;color:var(--gris);border-bottom:2px solid transparent;transition:color .2s,border-color .2s}.nombres button[aria-current=true]{color:var(--negro);border-color:var(--rojo)}
+
+    /* Agua */
+    .agua{padding-top:clamp(84px,11vw,170px)}.agua .titulo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:38px}
+    .cofre{position:relative;height:min(78svh,54vw);overflow:hidden;background:#7c0f14;touch-action:pan-y;cursor:crosshair;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+    .cofre>img,.cofre>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.cofre>canvas{opacity:0;transition:opacity .4s}.cofre.lista>canvas{opacity:1}
+    .cofre:after{content:'';position:absolute;inset:0 0 auto;height:110px;z-index:2;background:linear-gradient(#11121599,#11121500);pointer-events:none}
+    .lado{position:absolute;top:22px;z-index:3;color:#fff;font-weight:650;font-size:clamp(15px,1.4vw,20px);text-shadow:0 1px 12px #000a;pointer-events:none}.lado.sin{left:var(--orilla)}.lado.con{right:var(--orilla)}.lado{transition:opacity .18s}.lado.tapado{opacity:0}
+    .corte{position:absolute;z-index:4;top:0;bottom:0;left:var(--corte,50%);width:56px;margin-left:-28px;cursor:ew-resize;touch-action:pan-y}
+    .corte:before{content:'';position:absolute;left:27px;top:0;bottom:0;width:2px;background:#fff}.corte span{position:absolute;left:4px;bottom:26px;width:48px;height:48px;background:#fff;display:grid;place-items:center;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%)}
+    .corte:focus-visible{outline:none}.corte:focus-visible span{background:var(--rojo)}.corte svg{width:24px;fill:none;stroke:var(--negro);stroke-width:2.4}.fija .corte{pointer-events:none}.fija .mojar{display:none}
+    .mandos{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px;padding-block:26px 0}
+
+    /* PPF */
+    .ppf{padding-top:clamp(84px,11vw,170px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(300px,1fr);align-items:center;gap:24px 64px}
+    .funda{position:relative;aspect-ratio:2/1;margin-left:calc(var(--orilla)*-.6)}.funda>*{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+    .pelicula{visibility:hidden;-webkit-mask:var(--m) 50% 50%/contain no-repeat;mask:var(--m) 50% 50%/contain no-repeat;clip-path:inset(0 var(--falta,0%) 0 0)}
+    .pelicula:before{content:'';position:absolute;inset:0;background:#e8323a;opacity:.34;mix-blend-mode:multiply}.pelicula:after{content:'';position:absolute;inset:0 var(--falta,0%) 0 auto;width:9%;background:linear-gradient(90deg,transparent,#ff5a5f 70%,#fff);opacity:var(--filo,0)}
+    .elige{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:30px 0 18px}.opcion{min-height:52px;padding:8px 14px;background:#d9dbde;font-weight:650;transition:background .18s,color .18s}.opcion[aria-pressed=true]{background:var(--negro);color:#fff}
+    .ppf .nota{margin:16px 0 26px}
+
+    .servicios{padding-top:clamp(84px,11vw,170px)}.servicios ul{margin-top:34px;columns:2;column-gap:64px}.servicios li{break-inside:avoid;padding:14px 0;border-top:1px solid #c4c7cb;font-size:clamp(23px,2.5vw,38px);font-weight:500;font-stretch:108%;letter-spacing:-.015em;line-height:1.2}
+
+    .cotizar{margin-top:clamp(84px,11vw,170px);padding-block:clamp(72px,9vw,140px);background:var(--negro);color:#fff}
+    .cotizar .mesa{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px 80px;margin-top:44px}.cotizar fieldset{border:0;padding:0;margin:0 0 30px;min-width:0}.cotizar legend{padding:0;margin-bottom:12px;font-weight:600}
+    .ops{display:flex;flex-wrap:wrap;gap:6px}.ops .opcion{background:#2a2c31;color:#fff;min-height:48px;padding-inline:20px}.ops .opcion[aria-pressed=true]{background:#fff;color:var(--negro)}
+    .mensaje{font-size:clamp(26px,2.9vw,44px);font-weight:550;font-stretch:106%;letter-spacing:-.02em;line-height:1.18;margin-bottom:32px;min-height:3.6em}.cotizar .nota{color:#b3b7bd;margin-top:20px;font-size:15px}.cotizar :focus-visible{outline-color:#fff}
+
+    .taller{padding-block:clamp(72px,9vw,140px) max(48px,env(safe-area-inset-bottom));display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px 80px;align-items:end}
+    .taller address{font-style:normal;font-size:clamp(20px,1.7vw,26px);line-height:1.4;margin-top:22px}.taller .tel{font-size:clamp(30px,3.4vw,52px);font-weight:650;font-stretch:108%;letter-spacing:-.02em;line-height:1.1;display:inline-block;padding-block:8px}.taller img{width:180px;height:auto}
+    .pie{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;padding-top:40px}
+
+    .flota{position:fixed;z-index:30;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:58px;height:58px;background:var(--rojo-boton);color:#fff;display:grid;place-items:center;clip-path:polygon(9px 0,100% 0,calc(100% - 9px) 100%,0 100%);transition:opacity .2s,visibility .2s}.flota svg{width:28px;height:28px;fill:currentColor}.flota.fuera{opacity:0;visibility:hidden}
+
+    @media(hover:hover) and (pointer:fine){.boton:hover{background:#a9141d}.boton.negro:hover{background:#34363c}.nombres button:hover{color:var(--negro)}.opcion:not([aria-pressed=true]):hover{background:#c9ccd0}.ops .opcion:not([aria-pressed=true]):hover{background:#3b3e45}.cabeza nav a:not(.boton):hover{text-decoration:underline;text-decoration-color:var(--rojo);text-decoration-thickness:2px;text-underline-offset:8px}}
+    @media(max-width:1000px){.cabeza nav a:not(.boton){display:none}.ppf{grid-template-columns:1fr}.funda{margin-inline:calc(var(--orilla)*-.6)}}
+    .cabeza .boton{min-height:44px;padding:8px 22px;font-size:15px}
+    @media(max-width:760px),(max-width:1000px) and (orientation:portrait){
+      .cabeza{padding-block:max(12px,env(safe-area-inset-top)) 12px;background:linear-gradient(#111215cc,#11121500)}.cabeza img{width:104px}
+      .inicio{display:block;min-height:0;padding-bottom:20px}.inicio h1,.inicio .fila{max-width:none}.inicio .copia{padding-top:0;margin-top:-26px}.inicio .texto{margin:14px 0 22px}
+      .foto{position:relative;inset:auto;width:100%;height:min(108vw,58svh);clip-path:none;overflow:hidden}
+      .foto img{inset:0 auto auto 50%;width:auto;height:100%;aspect-ratio:4/3;max-width:none;translate:-50% 0;object-position:50% 50%}
+      .foto:after{inset:auto 0 0;height:22%;background:linear-gradient(transparent,var(--piso))}.arranque .foto:after{opacity:0}
+      .inicio .boton{flex:1 1 auto}.semaforo{top:min(50vw,27svh)}
+      .autos .titulo,.agua .titulo{display:block;margin-bottom:26px}.titulo .texto{margin-top:16px}
+      .pista{height:min(98vw,62svh)}.plano{top:60%;transform:translate(-50%,-60%);width:max(100%,calc(min(98vw,62svh)*1.42))}.coche>*{transform:none}
+      .ficha{grid-template-columns:1fr;gap:18px;padding-top:22px}.nombres{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--orilla)*-1);padding-inline:var(--orilla);order:-1;grid-column:auto}.nombres::-webkit-scrollbar{display:none}.nombres button{white-space:nowrap;flex:none}
+      .cofre{height:min(125vw,66svh)}.mandos{display:grid;gap:14px}.mandos .boton{width:100%}.mandos .fila{justify-content:space-between}
+      .servicios ul{columns:1}.cotizar .mesa,.taller{grid-template-columns:1fr}.cotizar .mesa{gap:14px}.mensaje{min-height:4.8em;margin-bottom:22px}.cotizar .boton,.ppf .boton{width:100%}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cabeza ancho">
+  <a href="#inicio" aria-label="G Prix Car Detailing, inicio"><picture><source media="(max-width:760px),(max-width:1000px) and (orientation:portrait)" srcset="img/logo-claro.svg"><img src="img/logo.svg" width="132" height="62" alt="G Prix Car Detailing"></picture></a>
+  <nav aria-label="Principal"><a href="#autos">Autos</a><a href="#agua">Cerámico</a><a href="#ppf">PPF</a><a href="#taller">El taller</a><a class="boton" href="#cotizar">Cotizar</a></nav>
+</header>
+
+<main id="contenido">
+  <section class="inicio" id="inicio" aria-labelledby="t-inicio">
+    <div class="foto">
+      <img src="img/taller-vacio-960.webp" srcset="img/taller-vacio-960.webp 960w, img/taller-vacio.webp 1920w" sizes="(max-width:760px) 145vw, 75vw" width="1920" height="1440" alt="" fetchpriority="high">
+      <img class="apagado" src="img/taller-apagado-960.webp" width="960" height="720" alt="">
+      <img class="auto" src="img/auto-488-960.webp" srcset="img/auto-488-960.webp 960w, img/auto-488.webp 1920w" sizes="(max-width:760px) 145vw, 75vw" width="1920" height="1440" alt="Ferrari 488 GTB rojo de frente, con el techo de hexágonos del taller reflejado en el cofre" fetchpriority="high">
+    </div>
+    <div class="semaforo" id="semaforo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="copia ancho">
+      <h1 id="t-inicio">Reflejo perfecto.</h1>
+      <p class="texto">PPF, cerámico y corrección de pintura en San Luis Potosí.</p>
+      <div class="fila"><a class="boton" data-wa="Hola G Prix, quiero cotizar un servicio para mi auto." href="https://wa.me/524441535317">Cotizar mi auto</a><a class="liga" href="#autos">Ver los autos</a></div>
+    </div>
+  </section>
+
+  <section class="autos" id="autos" aria-labelledby="t-autos">
+    <div class="titulo ancho"><h2 id="t-autos">La parrilla.</h2><p class="texto">Seis autos que ya pasaron por el taller. Deslízalos y mira correr la luz.</p></div>
+    <div class="pista" id="pista" tabindex="0" role="group" aria-roledescription="carrusel" aria-label="Autos del taller. Usa las flechas para cambiar.">
+      <div class="plano" id="plano"><img src="img/taller-vacio-960.webp" srcset="img/taller-vacio-960.webp 960w, img/taller-vacio.webp 1920w" sizes="(max-width:760px) 142vw, 100vw" width="1920" height="1440" loading="lazy" alt=""></div>
+    </div>
+    <div class="ficha ancho">
+      <div aria-live="polite"><h3 id="auto-nombre">Ferrari 488 GTB</h3><p class="texto" id="auto-trabajo">Recubrimiento cerámico</p></div>
+      <a class="boton negro" id="auto-wa" data-wa="Hola G Prix, vi el Ferrari 488 GTB en su página y quiero cotizar recubrimiento cerámico para mi auto." href="https://wa.me/524441535317">Quiero esto en mi auto</a>
+      <div class="nombres" id="nombres"></div>
+    </div>
+  </section>
+
+  <section class="agua" id="agua" aria-labelledby="t-agua">
+    <div class="titulo ancho"><h2 id="t-agua">Que el agua se vaya sola.</h2><p class="texto">El recubrimiento cerámico hace que el agua forme gotas y resbale. Échale agua y compara.</p></div>
+    <div class="cofre" id="cofre">
+      <img src="img/cofre-agua-960.webp" srcset="img/cofre-agua-960.webp 960w, img/cofre-agua.webp 2048w" sizes="(max-width:760px) 190vw, 100vw" width="2048" height="1365" loading="lazy" alt="Cofre rojo brillante, dividido para comparar cómo se comporta el agua sin cerámico y con cerámico">
+      <canvas id="agua-canvas" aria-hidden="true"></canvas>
+      <span class="lado sin">Sin cerámico</span><span class="lado con">Con cerámico</span>
+      <div class="corte" id="corte" role="slider" tabindex="0" aria-label="Mover la división" aria-valuemin="10" aria-valuemax="90" aria-valuenow="50"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></span></div>
+    </div>
+    <div class="mandos ancho">
+      <div class="fila"><button class="liga mojar" id="mojar" type="button">Echar agua</button><button class="liga mojar" id="secar" type="button">Secar</button><span class="nota">Simulación. Duración de 5 años, según el taller.</span></div>
+      <a class="boton" data-wa="Hola G Prix, quiero cotizar recubrimiento cerámico para mi auto." href="https://wa.me/524441535317">Cotizar cerámico</a>
+    </div>
+  </section>
+
+  <section class="ppf ancho" id="ppf" aria-labelledby="t-ppf">
+    <div class="funda" id="funda">
+      <img src="img/arriba-960.webp" srcset="img/arriba-960.webp 960w, img/arriba.webp 1920w" sizes="(max-width:1000px) 100vw, 60vw" width="1920" height="960" loading="lazy" alt="Auto visto desde arriba con las piezas cubiertas por la película señaladas en rojo">
+      <div class="pelicula" id="pelicula" aria-hidden="true"></div>
+    </div>
+    <div>
+      <h2 id="t-ppf">¿Hasta dónde lo proteges?</h2>
+      <div class="elige" id="paquetes" role="group" aria-label="Paquete de PPF"><button class="opcion" type="button" data-p="front" aria-pressed="true">Full front</button><button class="opcion" type="button" data-p="full" aria-pressed="false">Full body</button></div>
+      <p class="texto" id="ppf-texto" aria-live="polite">El frente del auto, donde pegan las piedras.</p>
+      <p class="nota">Película XPEL o Inozetek, hasta 10 años según el taller. Vista ilustrativa: confirma con el taller qué piezas incluye cada paquete.</p>
+      <a class="boton" id="ppf-wa" data-wa="Hola G Prix, quiero cotizar PPF full front para mi auto." href="https://wa.me/524441535317">Cotizar full front</a>
+    </div>
+  </section>
+
+  <section class="servicios ancho" aria-labelledby="t-servicios">
+    <h2 id="t-servicios">También hacemos</h2>
+    <ul><li>Corrección de pintura</li><li>Pulido y abrillantado</li><li>Lavado de interiores</li><li>Encerado</li><li>Cerámico en rines</li><li>Pintura de rines</li><li>Pintura de cromos</li></ul>
+  </section>
+
+  <section class="cotizar ancho" id="cotizar" aria-labelledby="t-cotizar">
+    <h2 id="t-cotizar">Tu vuelta empieza aquí.</h2>
+    <div class="mesa">
+      <div>
+        <fieldset><legend>¿Qué manejas?</legend><div class="ops" data-grupo="auto"><button class="opcion" type="button" aria-pressed="true" data-v="auto">Auto</button><button class="opcion" type="button" aria-pressed="false" data-v="SUV">SUV</button><button class="opcion" type="button" aria-pressed="false" data-v="pickup">Pickup</button><button class="opcion" type="button" aria-pressed="false" data-v="deportivo">Deportivo</button></div></fieldset>
+        <fieldset><legend>¿Qué le hacemos?</legend><div class="ops" data-grupo="servicio"><button class="opcion" type="button" aria-pressed="false" data-v="PPF">PPF</button><button class="opcion" type="button" aria-pressed="true" data-v="recubrimiento cerámico">Cerámico</button><button class="opcion" type="button" aria-pressed="false" data-v="corrección de pintura">Corrección de pintura</button><button class="opcion" type="button" aria-pressed="false" data-v="lavado de interiores">Interiores</button><button class="opcion" type="button" aria-pressed="false" data-v="">No sé cuál necesito</button></div></fieldset>
+      </div>
+      <div><p class="mensaje" id="mensaje" aria-live="polite">Hola G Prix, quiero cotizar recubrimiento cerámico para mi auto.</p>
+        <a class="boton" id="cotiza-wa" data-wa="Hola G Prix, quiero cotizar recubrimiento cerámico para mi auto." href="https://wa.me/524441535317">Mandar por WhatsApp</a>
+        <p class="nota">3, 6, 9 y 12 meses sin intereses con tarjeta de crédito.</p></div>
+    </div>
+  </section>
+
+  <section class="taller ancho" id="taller" aria-labelledby="t-taller">
+    <div><h2 id="t-taller">Nos vemos en Lomas.</h2><address>Sierra Leona 370-5, Lomas 2da sección.<br>Entre Marietta y Diepan, San Luis Potosí.</address></div>
+    <div><a class="tel" data-wa="Hola G Prix, me gustaría conocer sus servicios." href="https://wa.me/524441535317">444 153 5317</a>
+      <div class="fila"><a class="liga" href="https://www.google.com/maps/search/?api=1&amp;query=G%20Prix%20Car%20Detailing%20Sierra%20Leona%20370%20San%20Luis%20Potos%C3%AD" target="_blank" rel="noopener noreferrer">Cómo llegar</a><a class="liga" href="https://www.instagram.com/gprixcardetailing/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
+    <div class="pie"><a href="#inicio" aria-label="Volver al inicio" class="logo-pie"><img src="img/logo.svg" width="180" height="85" loading="lazy" alt="G Prix Car Detailing"></a><p class="nota">4.9 en Google</p></div>
+  </section>
+</main>
+<a class="flota fuera" id="flota" data-wa="Hola G Prix, quiero cotizar un servicio para mi auto." href="https://wa.me/524441535317" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.6-6.100c-.3-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.200 0-.300 0-.500l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.300-.8.800-1 1.700-.7 2.700.9 2.600 3 4.600 5.600 5.500 1.500.5 2.600.3 3.400-.600.3-.5.4-1 .3-1.100Z"/></svg></a>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id), raiz = document.documentElement, quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const wa = (a, texto) => { a.dataset.wa = texto; a.href = 'https://wa.me/524441535317?text=' + encodeURIComponent(texto); };
+  document.querySelectorAll('[data-wa]').forEach(a => { wa(a, a.dataset.wa); a.target = '_blank'; a.rel = 'noopener noreferrer'; });
+
+  // Images retry when a connection drops halfway.
+  const reintentar = img => { let n = 0; const otra = () => { if (n < 3) setTimeout(() => { const s = img.srcset; img.srcset = ''; img.srcset = s; img.src = img.src; }, [400, 1200, 3000][n++]); }; img.addEventListener('error', otra); if (img.complete && !img.naturalWidth && img.loading !== 'lazy') otra(); };
+  document.querySelectorAll('img').forEach(reintentar);
+
+  // Start lights
+  if (raiz.classList.contains('arranque')) {
+    try { sessionStorage.gprix = 1; } catch {}
+    let fin = false; const luces = [...$('semaforo').children], relojes = luces.map((l, i) => setTimeout(() => l.classList.add('on'), 180 + i * 260));
+    const arranca = () => { if (fin) return; fin = true; relojes.forEach(clearTimeout); raiz.classList.replace('arranque', 'prende'); setTimeout(() => raiz.classList.remove('prende'), 1300); ['pointerdown', 'keydown', 'wheel', 'scroll'].forEach(n => removeEventListener(n, arranca)); };
+    relojes.push(setTimeout(arranca, 1560)); ['pointerdown', 'keydown', 'wheel', 'scroll'].forEach(n => addEventListener(n, arranca, { passive: true }));
+  }
+
+  // The grid: one fixed workshop, six cars swapping places on it.
+  const autos = [
+    ['488', 'Ferrari 488 GTB', 'Recubrimiento cerámico', 'el Ferrari 488 GTB', 'recubrimiento cerámico'],
+    ['ferrari', 'Ferrari', 'PPF XPEL full body y cerámico', 'el Ferrari negro', 'PPF full body y cerámico'],
+    ['cullinan', 'Rolls-Royce Cullinan', 'PPF XPEL full front y cerámico', 'el Cullinan', 'PPF full front y cerámico'],
+    ['corvette', 'Corvette', 'Recubrimiento cerámico', 'el Corvette', 'recubrimiento cerámico'],
+    ['porsche', 'Porsche', 'PPF Inozetek full front', 'el Porsche', 'PPF full front'],
+    ['mercedes', 'Mercedes-Benz', 'Recubrimiento cerámico', 'el Mercedes', 'recubrimiento cerámico']
+  ], N = autos.length, pista = $('pista'), plano = $('plano');
+  const grande = innerWidth * (devicePixelRatio || 1) > 1100 ? '' : '-960';
+  const coches = autos.map(([slug, nombre], i) => {
+    const d = document.createElement('div'); d.className = 'coche'; d.dataset.src = `img/auto-${slug}${grande}.webp`;
+    d.innerHTML = `<img width="1920" height="1440" alt="${nombre} de frente en el taller"><div class="brillo"></div>`; plano.append(d);
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = nombre; b.addEventListener('click', () => ir(cerca(i))); $('nombres').append(b);
+    return { d, img: d.firstChild, luz: d.lastChild, b };
+  });
+  let pos = 0, meta = 0, vel = 0, tira = null, cuadro = 0, antes = 0, actual = -1, lista = false;
+  const mod = n => ((n % N) + N) % N, cerca = i => { let d = mod(i - meta); if (d > N / 2) d -= N; return meta + d; };
+  const traer = i => { const c = coches[mod(i)]; if (!lista || c.img.src) return; reintentar(c.img); c.img.src = c.d.dataset.src; c.luz.style.setProperty('--m', `url("${new URL(c.d.dataset.src, location)}")`); };
+  function pinta() {
+    coches.forEach((c, i) => {
+      let r = mod(i - pos); if (r > N / 2) r -= N;
+      const ve = Math.abs(r) < .999; c.d.classList.toggle('ve', ve); if (!ve) return;
+      c.d.style.transform = `translate3d(${r * 100}%,0,0)`;
+      c.luz.style.opacity = Math.min(1, Math.abs(r) * 5 + Math.abs(vel) * .5); c.luz.style.backgroundPosition = `${50 + r * 150}% 0`;
+    });
+    const n = mod(Math.round(pos)); if (n === actual) return; actual = n;
+    const [, nombre, trabajo, art, servicio] = autos[n];
+    $('auto-nombre').textContent = nombre; $('auto-trabajo').textContent = trabajo; wa($('auto-wa'), `Hola G Prix, vi ${art} en su página y quiero cotizar ${servicio} para mi auto.`);
+    coches.forEach((c, i) => c.b.setAttribute('aria-current', i === n)); traer(n); traer(n + 1); traer(n - 1);
+    const tiraNombres = $('nombres'), b = coches[n].b; if (tiraNombres.scrollWidth > tiraNombres.clientWidth) tiraNombres.scrollTo({ left: b.offsetLeft - tiraNombres.clientWidth / 2 + b.offsetWidth / 2, behavior: quieto ? 'auto' : 'smooth' });
+  }
+  function resorte(t) {
+    const dt = Math.min(.032, (t - (antes || t - 16)) / 1000); antes = t;
+    vel += ((meta - pos) * 90 - vel * 17) * dt; pos += vel * dt;
+    if (Math.abs(meta - pos) < .0006 && Math.abs(vel) < .004) { pos = meta; vel = 0; cuadro = 0; antes = 0; pinta(); return; }
+    pinta(); cuadro = requestAnimationFrame(resorte);
+  }
+  function ir(n) { meta = n; traer(n); if (quieto) { pos = n; vel = 0; return pinta(); } if (!cuadro) cuadro = requestAnimationFrame(resorte); }
+  pista.addEventListener('pointerdown', e => { if (!e.isPrimary || e.button) return; cancelAnimationFrame(cuadro); cuadro = 0; antes = 0; tira = { x: e.clientX, p: pos, ux: e.clientX, ut: e.timeStamp }; vel = 0; pista.setPointerCapture(e.pointerId); });
+  pista.addEventListener('pointermove', e => { if (!tira || !e.isPrimary) return; const a = plano.clientWidth, dt = Math.max(1, e.timeStamp - tira.ut); vel = vel * .6 - (e.clientX - tira.ux) / a / dt * 1000 * .4; tira.ux = e.clientX; tira.ut = e.timeStamp; pos = tira.p - (e.clientX - tira.x) / a; pinta(); });
+  const soltar = e => { if (!tira) return; const movido = pos - tira.p, base = Math.round(tira.p); if (e.timeStamp - tira.ut > 90) vel = 0; tira = null; ir(Math.abs(movido) > .16 || Math.abs(vel) > .5 && Math.abs(movido) > .02 ? base + Math.sign(movido) * Math.max(1, Math.round(Math.abs(movido))) : base); };
+  ['pointerup', 'pointercancel'].forEach(n => pista.addEventListener(n, soltar));
+  pista.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); ir(meta + (e.key === 'ArrowRight' ? 1 : -1)); } });
+  pinta();
+
+  // Water
+  const cofre = $('cofre'), corte = $('corte'); let agua = null, division = .5, lluvia = 0, llovio = false, ultimo = null, aLaVista = false;
+  const fija = () => cofre.classList.add('fija');
+  function llover(ms = 1200) {
+    if (!agua) return; if (quieto) return agua.echar(.5, .5); cancelAnimationFrame(lluvia); const ini = performance.now(); let n = 0;
+    const cae = t => { const f = (t - ini) / ms; if (f > 1) return; if (n++ % 2 === 0) { const y = .12 + f * .5; agua.echar(Math.random() * (division - .06) + .03, y + Math.random() * .2, 0, 0, .7); agua.echar(division + .03 + Math.random() * (.94 - division), y + Math.random() * .2, 0, 0, .7); } lluvia = requestAnimationFrame(cae); };
+    lluvia = requestAnimationFrame(cae);
+  }
+  function abreAgua() {
+    const s = document.createElement('script'); s.src = 'agua.js'; s.onerror = fija;
+    s.onload = () => { agua = window.crearAgua($('agua-canvas'), { imagen: 'img/cofre-agua.webp', imagenChica: 'img/cofre-agua-960.webp', reducido: quieto, alFallar: fija, alListo() { cofre.classList.add('lista'); agua.dividir(division); if (aLaVista && !llovio) { llovio = true; llover(); } } }); window.agua = agua; };
+    document.head.append(s);
+  }
+  const echar = e => { const r = cofre.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height, paso = ultimo ? Math.hypot(e.clientX - ultimo.x, e.clientY - ultimo.y) : 99; if (paso < 13) return; agua?.echar(x, y, ultimo ? Math.sign(e.clientX - ultimo.x) : 0, 0, .8); ultimo = { x: e.clientX, y: e.clientY }; };
+  cofre.addEventListener('pointerdown', e => { if (e.isPrimary && !e.target.closest('.corte')) { ultimo = null; echar(e); } });
+  cofre.addEventListener('pointermove', e => { if (e.isPrimary && !e.target.closest('.corte')) echar(e); });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(n => cofre.addEventListener(n, () => { ultimo = null; }));
+  $('mojar').addEventListener('click', () => llover()); $('secar').addEventListener('click', () => { cancelAnimationFrame(lluvia); agua?.limpiar(); });
+  const divide = v => { division = Math.max(.1, Math.min(.9, v)); cofre.style.setProperty('--corte', division * 100 + '%'); corte.setAttribute('aria-valuenow', Math.round(division * 100)); agua?.dividir(division); const w = cofre.clientWidth, [a, b] = cofre.querySelectorAll('.lado'); a.classList.toggle('tapado', a.offsetLeft + a.offsetWidth + 10 > division * w); b.classList.toggle('tapado', b.offsetLeft - 10 < division * w); };
+  corte.addEventListener('pointerdown', e => { if (e.isPrimary) corte.setPointerCapture(e.pointerId); });
+  corte.addEventListener('pointermove', e => { if (!corte.hasPointerCapture(e.pointerId)) return; const r = cofre.getBoundingClientRect(); divide((e.clientX - r.left) / r.width); });
+  corte.addEventListener('keydown', e => { const d = { ArrowLeft: -.04, ArrowRight: .04 }[e.key]; if (d) { e.preventDefault(); divide(division + d); } });
+
+  // PPF coverage
+  const peli = $('pelicula'), textos = { front: 'El frente del auto, donde pegan las piedras.', full: 'Toda la carrocería pintada, de punta a punta.' }; let viaje = 0;
+  function cubre(p, anima) {
+    document.querySelectorAll('#paquetes button').forEach(b => b.setAttribute('aria-pressed', b.dataset.p === p));
+    $('ppf-texto').textContent = textos[p]; $('ppf-wa').textContent = `Cotizar full ${p === 'front' ? 'front' : 'body'}`; wa($('ppf-wa'), `Hola G Prix, quiero cotizar PPF full ${p === 'front' ? 'front' : 'body'} para mi auto.`);
+    peli.style.setProperty('--m', `url("${new URL(`img/piezas-${p}.webp`, location)}")`); peli.style.visibility = 'visible'; cancelAnimationFrame(viaje);
+    if (quieto || !anima) { peli.style.setProperty('--falta', '0%'); return; }
+    const ini = performance.now(), va = t => { const f = Math.min(1, (t - ini) / 1100), e = 1 - (1 - f) ** 3; peli.style.setProperty('--falta', (1 - e) * 86 + '%'); peli.style.setProperty('--filo', f < 1 ? 1 - f * f : 0); if (f < 1) viaje = requestAnimationFrame(va); else peli.style.setProperty('--falta', '0%'); };
+    viaje = requestAnimationFrame(va);
+  }
+  $('paquetes').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.getAttribute('aria-pressed') !== 'true') cubre(b.dataset.p, true); });
+
+  // Quote
+  const pedido = { auto: 'auto', servicio: 'recubrimiento cerámico' };
+  document.querySelectorAll('.ops').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return; pedido[g.dataset.grupo] = b.dataset.v;
+    g.querySelectorAll('button').forEach(o => o.setAttribute('aria-pressed', o === b));
+    const m = pedido.servicio ? `Hola G Prix, quiero cotizar ${pedido.servicio} para mi ${pedido.auto}.` : `Hola G Prix, quiero proteger mi ${pedido.auto} y no sé qué servicio necesito.`;
+    $('mensaje').textContent = m; wa($('cotiza-wa'), m);
+  }));
+
+  // Lazy starts and the floating button
+  const al = (el, op, fn) => { const o = new IntersectionObserver(es => es.some(e => e.isIntersecting) && (o.disconnect(), fn()), op); o.observe(el); };
+  al(pista, { rootMargin: '500px' }, () => { lista = true; [0, 1, -1].forEach(d => traer(actual + d)); });
+  al(cofre, { rootMargin: '600px' }, abreAgua);
+  al($('funda'), { threshold: .35 }, () => cubre('front', true));
+  new IntersectionObserver(([e]) => { aLaVista = e.isIntersecting && e.intersectionRatio > .35; if (!agua) return; e.isIntersecting ? agua.seguir() : agua.pausar(); if (aLaVista && !llovio && cofre.classList.contains('lista')) { llovio = true; llover(); } }, { threshold: [0, .4] }).observe(cofre);
+  const vistos = new Set(), ojo = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vistos.add(e.target) : vistos.delete(e.target)); $('flota').classList.toggle('fuera', vistos.size > 0); });
+  [document.querySelector('.inicio'), pista, cofre, $('nombres'), $('funda'), ...document.querySelectorAll('main [data-wa],.mandos,.cotizar,.taller')].forEach(e => ojo.observe(e));
+})();
+</script>
+</body>
+</html>
